@@ -21,7 +21,27 @@ foreach(cpp_file ${ALL_CPP_SOURCES})
     get_filename_component(file_dir ${cpp_file} DIRECTORY)
     get_filename_component(exe_name ${cpp_file} NAME_WE)
 
-    add_executable(${exe_name} ${cpp_file})
+    add_executable(${exe_name} ${cpp_file}
+            02_面向对象编程.cpp
+            02_面向对象编程/2-1-属性和行为.cpp
+            01_Base/03_指针/9-1-指针和地址.cpp
+            01_Base/03_指针/9-2-指针的定义和使用.cpp
+            01_Base/03_指针/9-3-指针的内存空间.cpp
+            01_Base/03_指针/9-4-空指针和野指针.cpp
+            01_Base/03_指针/9-5-1-指针常量.cpp
+            01_Base/03_指针/9-5-2-常量指针.cpp
+            01_Base/03_指针/9-5-3-常量指针常量.cpp
+            01_Base/03_指针/9-6-1-指针和数组的关系.cpp
+            01_Base/03_指针/9-6-2-指针数组.cpp
+            01_Base/03_指针/9-6-3-数组指针.cpp
+            01_Base/03_指针/9-6-4-指针数组和数组指针.cpp
+            01_Base/03_指针/9-7-1-指针传参.cpp
+            01_Base/03_指针/9-7-2-指针函数.cpp
+            01_Base/03_指针/9-7-3-函数指针.cpp
+            01_Base/03_指针/9-7-4-函数指针类型定义.cpp
+            01_Base/03_指针/9-7-5-函数指针数组.cpp
+            01_Base/03_指针/9-8-1-习题-手机短号.cpp
+            01_Base/03_指针/9-8-2-习题-整除的尾数.cpp)
     # 输出到对应源码目录结构的bin文件夹
     set_target_properties(${exe_name} PROPERTIES
             RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin/${file_dir}
