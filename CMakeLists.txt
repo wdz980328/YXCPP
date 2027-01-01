@@ -41,7 +41,14 @@ foreach(cpp_file ${ALL_CPP_SOURCES})
             01_Base/03_指针/9-7-4-函数指针类型定义.cpp
             01_Base/03_指针/9-7-5-函数指针数组.cpp
             01_Base/03_指针/9-8-1-习题-手机短号.cpp
-            01_Base/03_指针/9-8-2-习题-整除的尾数.cpp)
+            01_Base/03_指针/9-8-2-习题-整除的尾数.cpp
+            01_Base/04_结构体/10-1-结构体的定义和使用.cpp
+            01_Base/04_结构体/10-2-结构体数组.cpp
+            01_Base/04_结构体/10-3-结构体指针.cpp
+            01_Base/04_结构体/10-4-嵌套结构体.cpp
+            01_Base/04_结构体/10-5-结构体传参.cpp
+            01_Base/04_结构体/10-6-习题-Rectangles.cpp
+            01_Base/04_结构体/10-6-习题-今年暑假不AC.cpp)
     # 输出到对应源码目录结构的bin文件夹
     set_target_properties(${exe_name} PROPERTIES
             RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin/${file_dir}
