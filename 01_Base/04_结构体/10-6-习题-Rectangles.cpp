@@ -18,10 +18,20 @@ struct Rect {
 
 Rect r1,r2;
 
+double Max(double a, double b)
+{
+    return a > b ? a : b;
+}
+
+double Min(double a, double b)
+{
+    return a < b ? a : b;
+}
+
 int main ()
 {
     while (cin>>r1.lt.x>>r1.lt.y>>r1.rd.x>>r1.rd.y>>r2.lt.x>>r2.lt.y>>r2.rd.x>>r2.rd.y) {
-        
+
         double maxx = max(r1.lt.x,r2.lt.x);
         double minx = min(r1.rd.x,r2.rd.x);
 

@@ -48,7 +48,14 @@ foreach(cpp_file ${ALL_CPP_SOURCES})
             01_Base/04_结构体/10-4-嵌套结构体.cpp
             01_Base/04_结构体/10-5-结构体传参.cpp
             01_Base/04_结构体/10-6-习题-Rectangles.cpp
-            01_Base/04_结构体/10-6-习题-今年暑假不AC.cpp)
+            01_Base/04_结构体/10-6-习题-今年暑假不AC.cpp
+            01_Base/05_联合体/11-1-联合体的定义和使用.cpp
+            01_Base/05_联合体/11-2-内存布局.cpp
+            01_Base/05_联合体/11-3-应用实例.cpp
+            01_Base/06_堆栈/12-1-代码区.cpp
+            01_Base/06_堆栈/12-2-全局区.cpp
+            01_Base/06_堆栈/12-3-栈区.cpp
+            01_Base/06_堆栈/12-4-堆区.cpp)
     # 输出到对应源码目录结构的bin文件夹
     set_target_properties(${exe_name} PROPERTIES
             RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin/${file_dir}
