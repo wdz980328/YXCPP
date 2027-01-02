@@ -55,7 +55,9 @@ foreach(cpp_file ${ALL_CPP_SOURCES})
             01_Base/06_堆栈/12-1-代码区.cpp
             01_Base/06_堆栈/12-2-全局区.cpp
             01_Base/06_堆栈/12-3-栈区.cpp
-            01_Base/06_堆栈/12-4-堆区.cpp)
+            01_Base/06_堆栈/12-4-堆区.cpp
+            01_Base/06_堆栈/12-5-1-内存申请释放.cpp
+            01_Base/06_堆栈/12-5-2-数组申请释放.cpp)
     # 输出到对应源码目录结构的bin文件夹
     set_target_properties(${exe_name} PROPERTIES
             RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin/${file_dir}
